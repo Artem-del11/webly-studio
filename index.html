@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO -->
+    <title>Webly Studio — Создание сайтов под ключ | Артём из Екатеринбурга</title>
+    <meta name="description" content="Webly Studio — создаём современные сайты для бизнеса: лендинги, визитки, интернет-магазины. Работаем с HTML/CSS/JS, Tilda, WordPress, Figma. Цены от 1000₽. Заказать сайт в Екатеринбурге.">
+    <meta name="keywords" content="создание сайтов, веб-разработка, лендинг, сайт-визитка, интернет-магазин, Tilda, WordPress, Екатеринбург, веб-студия, заказать сайт">
+    <meta name="author" content="Webly Studio">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Webly Studio — Создание сайтов под ключ">
+    <meta property="og:description" content="Современные сайты для бизнеса. Лендинги, визитки, магазины. От 1000₽.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://artem-del11.github.io/webly-studio/">
+    <meta property="og:image" content="https://artem-del11.github.io/webly-studio/images/logo.png">
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo-icon.png" type="image/png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SVG ФИЛЬТР -->
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <filter id="liquid">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -10" result="liquid"/>
+                <feComposite in="SourceGraphic" in2="liquid" operator="atop"/>
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader__content">
+            <img src="images/logo.png" alt="Webly Studio" class="loader__logo">
+            <div class="loader__text">WEBLY</div>
+            <div class="loader__bar">
+                <div class="loader__progress"></div>
+            </div>
+            <div class="loader__counter" id="loaderCounter">0%</div>
+        </div>
+    </div>
+
+    <!-- КУРСОР -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- КАПЛИ -->
+    <div class="drops-container" id="dropsContainer"></div>
+
+    <!-- ФОН -->
+    <div class="bg-gradient">
+        <div class="bg-blob bg-blob--1"></div>
+        <div class="bg-blob bg-blob--2"></div>
+        <div class="bg-blob bg-blob--3"></div>
+    </div>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Webly Logo" class="logo__img">
+                <span class="logo__text">WEBLY</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <a href="#about" class="nav__link"><span>01</span> About</a>
+                <a href="#services" class="nav__link"><span>02</span> Services</a>
+                <a href="#projects" class="nav__link"><span>03</span> Projects</a>
+                <a href="#stack" class="nav__link"><span>04</span> Stack</a>
+                <a href="#process" class="nav__link"><span>05</span> Process</a>
+                <a href="#calculator" class="nav__link"><span>06</span> Calc</a>
+                <a href="#prices" class="nav__link"><span>07</span> Prices</a>
+                <a href="#faq" class="nav__link"><span>08</span> FAQ</a>
+                <a href="#contact" class="nav__link"><span>09</span> Contact</a>
+            </nav>
+            
+            <a href="#contact" class="btn-contact magnetic">
+                <span>Let's talk</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero__container">
+            <div class="hero__top">
+                <span class="hero__label">● Available for projects 2026</span>
+                <span class="hero__location">📍 Екатеринбург, RU</span>
+            </div>
+            
+            <h1 class="hero__title">
+                <span class="hero__line">DIGITAL</span>
+                <span class="hero__line hero__line--italic">creator</span>
+                <span class="hero__line">OF THE</span>
+                <span class="hero__line hero__line--accent">FUTURE</span>
+            </h1>
+            
+            <div class="hero__bottom">
+                <div class="hero__info glass-card">
+                    <span class="hero__info-label">Currently</span>
+                    <span class="hero__info-text">Создаю современные веб-продукты для бизнеса</span>
+                </div>
+                
+                <a href="#about" class="hero__scroll magnetic">
+                    <span>Scroll</span>
+                    <div class="hero__scroll-line"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">01</span>
+                <span class="section__label">About me</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <div class="about__grid">
+                <div class="about__content">
+                    <h2 class="about__title">
+                        Привет, я <span class="italic">Артём</span>.<br>
+                        Основатель <span class="underline">Webly Studio</span>.<br>
+                        Создаю продукты которые <span class="accent">впечатляют</span>.
+                    </h2>
+                    
+                    <div class="about__text">
+                        <p>Я веб-разработчик из Екатеринбурга и основатель студии Webly.</p>
+                        <p>Создаю современные сайты, которые не просто красиво выглядят, а реально помогают бизнесу расти. Каждый проект — это сочетание чистого кода, продуманного дизайна и заботы о пользователе.</p>
+                        <p>Работаю с современными технологиями: HTML/CSS/JavaScript, Tilda, WordPress, Figma. Делаю всё — от простого лендинга до интернет-магазина под ключ.</p>
+                    </div>
+                    
+                    <div class="about__stats">
+                        <div class="about-stat glass-card">
+                            <span class="about-stat__num">24/7</span>
+                            <p class="about-stat__label">На связи<br>с клиентом</p>
+                        </div>
+                        <div class="about-stat glass-card">
+                            <span class="about-stat__num" data-target="30">0</span>
+                            <p class="about-stat__label">Дней<br>поддержки</p>
+                        </div>
+                        <div class="about-stat glass-card">
+                            <span class="about-stat__num" data-target="100">0</span>
+                            <span class="about-stat__plus">%</span>
+                            <p class="about-stat__label">Гарантия<br>качества</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about__visual">
+                    <div class="about__circle glass-circle">
+                        <div class="about__circle-inner">
+                            <img src="images/logo.png" alt="Webly Logo" class="about__circle-icon">
+                            <span class="about__circle-text">STUDIO<br>SINCE 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">02</span>
+                <span class="section__label">What I do</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="services__title">Услуги<br>которые я <span class="italic">предоставляю</span></h2>
+            
+            <div class="services__list">
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">01</span>
+                        <h3 class="service-row__title">Landing Pages</h3>
+                    </div>
+                    <p class="service-row__desc">Продающие одностраничные сайты с современным дизайном и анимациями</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">02</span>
+                        <h3 class="service-row__title">Web Development</h3>
+                    </div>
+                    <p class="service-row__desc">Многостраничные сайты-визитки для бизнеса с уникальным дизайном</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">03</span>
+                        <h3 class="service-row__title">Responsive Design</h3>
+                    </div>
+                    <p class="service-row__desc">Адаптивная вёрстка под все устройства от мобильных до больших экранов</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">04</span>
+                        <h3 class="service-row__title">Modernization</h3>
+                    </div>
+                    <p class="service-row__desc">Доработка существующих сайтов, исправление багов, добавление функций</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">05</span>
+                        <h3 class="service-row__title">E-commerce</h3>
+                    </div>
+                    <p class="service-row__desc">Интернет-магазины на WordPress (WooCommerce) и Tilda с приёмом оплаты</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">06</span>
+                        <h3 class="service-row__title">CMS Development</h3>
+                    </div>
+                    <p class="service-row__desc">Сайты на популярных платформах Tilda и WordPress с админ-панелью</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                
+                <div class="service-row glass-row">
+                    <div class="service-row__left">
+                        <span class="service-row__num">07</span>
+                        <h3 class="service-row__title">UI/UX Design</h3>
+                    </div>
+                    <p class="service-row__desc">Вёрстка по готовому макету Figma с пиксель-перфект точностью</p>
+                    <div class="service-row__icon">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">03</span>
+                <span class="section__label">Selected works</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="projects__title">
+                Последние<br>
+                <span class="italic">проекты</span>
+            </h2>
+            
+            <div class="projects__list">
+                <a href="https://artem-del11.github.io/webly-whitedent/" target="_blank" class="project-item glass-row">
+                    <div class="project-item__num">01</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">WhiteDent</h3>
+                        <span class="project-item__category">Стоматология · Web Design</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-item__year">2025</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </a>
+                
+                <a href="https://artem-del11.github.io/webly-powerfit/" target="_blank" class="project-item glass-row">
+                    <div class="project-item__num">02</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">PowerFit</h3>
+                        <span class="project-item__category">Фитнес-клуб · Landing</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-item__year">2025</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </a>
+                
+                <a href="https://artem-del11.github.io/webly-autopro/" target="_blank" class="project-item glass-row">
+                    <div class="project-item__num">03</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">AutoPro</h3>
+                        <span class="project-item__category">Автосервис · Premium Site</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-item__year">2025</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </a>
+                
+                <a href="https://artem-del11.github.io/webly-blade/" target="_blank" class="project-item glass-row">
+                    <div class="project-item__num">04</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">BLADE</h3>
+                        <span class="project-item__category">Барбершоп · Vintage Style</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-item__year">2025</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </a>
+                
+                <a href="https://artem-del11.github.io/webly-coffee/" target="_blank" class="project-item glass-row">
+                    <div class="project-item__num">05</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">Bean & Brew</h3>
+                        <span class="project-item__category">Кофейня · Cozy Landing</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-item__year">2025</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </div>
+                </a>
+                
+                <a href="#calculator" class="project-item project-item--placeholder glass-row">
+                    <div class="project-item__num">06</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">Твой проект здесь</h3>
+                        <span class="project-item__category">Закажи сайт · Стань следующим</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>YOUR</span>
+                        <span>BRAND</span>
+                        <span>HERE</span>
+                    </div>
+                    <div class="project-item__year">2026</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </a>
+                
+                <a href="#calculator" class="project-item project-item--placeholder glass-row">
+                    <div class="project-item__num">07</div>
+                    <div class="project-item__info">
+                        <h3 class="project-item__title">Твой проект здесь</h3>
+                        <span class="project-item__category">Закажи сайт · Стань следующим</span>
+                    </div>
+                    <div class="project-item__tags">
+                        <span>YOUR</span>
+                        <span>BRAND</span>
+                        <span>HERE</span>
+                    </div>
+                    <div class="project-item__year">2026</div>
+                    <div class="project-item__arrow">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="stack" id="stack">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">04</span>
+                <span class="section__label">Tech stack</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="stack__title">
+                Инструменты<br>
+                <span class="italic">которыми я владею</span>
+            </h2>
+            
+            <div class="stack__grid">
+                <div class="stack-item glass-card">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-cube"></i>
+                    <span>Tilda</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-wordpress"></i>
+                    <span>WordPress</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-figma"></i>
+                    <span>Figma</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-node-js"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-code"></i>
+                    <span>VS Code</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Responsive</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-bolt"></i>
+                    <span>Performance</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fab fa-telegram"></i>
+                    <span>Telegram API</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-database"></i>
+                    <span>LocalStorage</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-server"></i>
+                    <span>REST API</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-rocket"></i>
+                    <span>Deploy</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-magic"></i>
+                    <span>Animations</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <span>Canva</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-search"></i>
+                    <span>SEO Basics</span>
+                </div>
+                <div class="stack-item glass-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Cross-browser</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">05</span>
+                <span class="section__label">How I work</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="process__title">
+                Процесс<br>
+                <span class="italic">работы</span>
+            </h2>
+            
+            <div class="process__list">
+                <div class="process-step glass-card">
+                    <span class="process-step__num">01</span>
+                    <h3 class="process-step__title">Обсуждаем задачу</h3>
+                    <p class="process-step__desc">Вы рассказываете о проекте, я задаю уточняющие вопросы. Согласуем цели и пожелания.</p>
+                    <span class="process-step__time">~30 минут</span>
+                </div>
+                
+                <div class="process-step glass-card">
+                    <span class="process-step__num">02</span>
+                    <h3 class="process-step__title">Составляю смету</h3>
+                    <p class="process-step__desc">Готовлю подробную смету с ценой, сроками и описанием каждого этапа работы.</p>
+                    <span class="process-step__time">~1 день</span>
+                </div>
+                
+                <div class="process-step glass-card">
+                    <span class="process-step__num">03</span>
+                    <h3 class="process-step__title">Создаю дизайн</h3>
+                    <p class="process-step__desc">Делаю макет сайта в Figma или сразу прототип. Согласуем дизайн до старта разработки.</p>
+                    <span class="process-step__time">1-3 дня</span>
+                </div>
+                
+                <div class="process-step glass-card">
+                    <span class="process-step__num">04</span>
+                    <h3 class="process-step__title">Разрабатываю сайт</h3>
+                    <p class="process-step__desc">Пишу чистый код, верстаю адаптив, добавляю анимации. Каждый день показываю прогресс.</p>
+                    <span class="process-step__time">3-14 дней</span>
+                </div>
+                
+                <div class="process-step glass-card">
+                    <span class="process-step__num">05</span>
+                    <h3 class="process-step__title">Тестирую</h3>
+                    <p class="process-step__desc">Проверяю работу на всех устройствах и браузерах. Исправляю баги, оптимизирую скорость.</p>
+                    <span class="process-step__time">1 день</span>
+                </div>
+                
+                <div class="process-step glass-card">
+                    <span class="process-step__num">06</span>
+                    <h3 class="process-step__title">Запускаю</h3>
+                    <p class="process-step__desc">Размещаю сайт на вашем хостинге или подключаю домен. Передаю исходники и инструкции.</p>
+                    <span class="process-step__time">~1 час</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">06</span>
+                <span class="section__label">Smart calculator</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="calculator__title">
+                Рассчитай<br>
+                <span class="italic">стоимость сайта</span>
+            </h2>
+            
+            <p class="calculator__subtitle">Выбери параметры — получи точную цену за 30 секунд ⚡</p>
+            
+            <div class="calculator__wrapper glass-card">
+                
+                <!-- Шаг 1: Тип сайта -->
+                <div class="calc-step">
+                    <div class="calc-step__header">
+                        <span class="calc-step__num">01</span>
+                        <h3 class="calc-step__title">Тип сайта</h3>
+                    </div>
+                    <div class="calc-options calc-options--radio" data-name="type">
+                        <label class="calc-option">
+                            <input type="radio" name="type" value="landing" data-price="5000" checked>
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Лендинг</span>
+                                <span class="calc-option__desc">1 страница</span>
+                                <span class="calc-option__price">5 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="type" value="visitka" data-price="10000">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Сайт-визитка</span>
+                                <span class="calc-option__desc">3-5 страниц</span>
+                                <span class="calc-option__price">10 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="type" value="shop" data-price="25000">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Интернет-магазин</span>
+                                <span class="calc-option__desc">с каталогом</span>
+                                <span class="calc-option__price">25 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="type" value="update" data-price="1500">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Доработка</span>
+                                <span class="calc-option__desc">существующего</span>
+                                <span class="calc-option__price">1 500 ₽</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Шаг 2: Платформа -->
+                <div class="calc-step">
+                    <div class="calc-step__header">
+                        <span class="calc-step__num">02</span>
+                        <h3 class="calc-step__title">Технология</h3>
+                    </div>
+                    <div class="calc-options calc-options--radio" data-name="platform">
+                        <label class="calc-option">
+                            <input type="radio" name="platform" value="code" data-price="0" checked>
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Чистый код</span>
+                                <span class="calc-option__desc">HTML/CSS/JS</span>
+                                <span class="calc-option__price">+0 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="platform" value="tilda" data-price="0">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Tilda</span>
+                                <span class="calc-option__desc">конструктор</span>
+                                <span class="calc-option__price">+0 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="platform" value="wordpress" data-price="3000">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">WordPress</span>
+                                <span class="calc-option__desc">CMS</span>
+                                <span class="calc-option__price">+3 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="platform" value="figma" data-price="2000">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">По Figma</span>
+                                <span class="calc-option__desc">по макету</span>
+                                <span class="calc-option__price">+2 000 ₽</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Шаг 3: Дополнительные опции -->
+                <div class="calc-step">
+                    <div class="calc-step__header">
+                        <span class="calc-step__num">03</span>
+                        <h3 class="calc-step__title">Дополнительно</h3>
+                    </div>
+                    <div class="calc-options calc-options--check" data-name="options">
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="adaptive" data-price="2000" data-label="Адаптив">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Адаптив</span>
+                                <span class="calc-option__price">+2 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="seo" data-price="3000" data-label="SEO">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">SEO-оптимизация</span>
+                                <span class="calc-option__price">+3 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="animations" data-price="2500" data-label="Анимации">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Анимации</span>
+                                <span class="calc-option__price">+2 500 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="tgbot" data-price="2000" data-label="Telegram-бот">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Telegram-бот</span>
+                                <span class="calc-option__price">+2 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="crm" data-price="5000" data-label="CRM-интеграция">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Интеграция с CRM</span>
+                                <span class="calc-option__price">+5 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="calc" data-price="3000" data-label="Калькулятор">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Калькулятор</span>
+                                <span class="calc-option__price">+3 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="cabinet" data-price="10000" data-label="Личный кабинет">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Личный кабинет</span>
+                                <span class="calc-option__price">+10 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="multilang" data-price="5000" data-label="Многоязычность">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Многоязычность</span>
+                                <span class="calc-option__price">+5 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="payment" data-price="5000" data-label="Подключение оплаты">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Подключение оплаты</span>
+                                <span class="calc-option__price">+5 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="email" data-price="2000" data-label="Корпоративная почта">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Корпоративная почта</span>
+                                <span class="calc-option__price">+2 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="hosting" data-price="1500" data-label="Установка на хостинг">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Установка на хостинг</span>
+                                <span class="calc-option__price">+1 500 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="options" value="domain" data-price="1000" data-label="Подключение домена">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Подключение домена</span>
+                                <span class="calc-option__price">+1 000 ₽</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Шаг 4: Срочность -->
+                <div class="calc-step">
+                    <div class="calc-step__header">
+                        <span class="calc-step__num">04</span>
+                        <h3 class="calc-step__title">Срочность</h3>
+                    </div>
+                    <div class="calc-options calc-options--radio" data-name="urgency">
+                        <label class="calc-option">
+                            <input type="radio" name="urgency" value="normal" data-multiplier="1" checked>
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Обычные сроки</span>
+                                <span class="calc-option__desc">от 3 дней</span>
+                                <span class="calc-option__price">×1.0</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="urgency" value="urgent" data-multiplier="1.3">
+                            <span class="calc-option__box">
+                                <span class="calc-option__label">Срочно</span>
+                                <span class="calc-option__desc">1-2 дня</span>
+                                <span class="calc-option__price">+30%</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Итог -->
+                <div class="calc-result">
+                    <div class="calc-result__top">
+                        <div class="calc-result__info">
+                            <span class="calc-result__label">Итоговая стоимость</span>
+                            <div class="calc-result__price">
+                                <span id="calcTotal">5000</span>
+                                <span class="calc-result__currency">₽</span>
+                            </div>
+                            <span class="calc-result__time" id="calcTime">⏱ Срок: 3-5 дней</span>
+                        </div>
+                        <button class="calc-result__btn magnetic" id="calcOrderBtn">
+                            <span>Заказать сайт</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="prices" id="prices">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">07</span>
+                <span class="section__label">Pricing</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="prices__title">
+                Прайс<br>
+                <span class="italic">на услуги</span>
+            </h2>
+            
+            <div class="prices__grid">
+                <div class="price-card glass-card">
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Эконом</span>
+                        <h3 class="price-card__title">Сайт по образцу</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">1 000</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> Копия первого экрана</li>
+                        <li><i class="fas fa-check"></i> Базовая адаптивность</li>
+                        <li><i class="fas fa-check"></i> Замена текстов</li>
+                        <li><i class="fas fa-check"></i> 1 правка</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+                
+                <div class="price-card glass-card">
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Старт</span>
+                        <h3 class="price-card__title">Доработка сайта</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">500</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> 1 правка любой сложности</li>
+                        <li><i class="fas fa-check"></i> Тестирование</li>
+                        <li><i class="fas fa-check"></i> Гарантия результата</li>
+                        <li><i class="fas fa-check"></i> До 60 минут</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+                
+                <div class="price-card glass-card">
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Базовый</span>
+                        <h3 class="price-card__title">Адаптивная вёрстка</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">1 000</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> Адаптив 1 страницы</li>
+                        <li><i class="fas fa-check"></i> Тестирование на устройствах</li>
+                        <li><i class="fas fa-check"></i> Бургер-меню</li>
+                        <li><i class="fas fa-check"></i> Безлимит правок</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+                
+                <div class="price-card price-card--featured glass-card">
+                    <div class="price-card__badge">⭐ Топ</div>
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Стандарт</span>
+                        <h3 class="price-card__title">Продающий лендинг</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">2 000</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> Лендинг 5-7 секций</li>
+                        <li><i class="fas fa-check"></i> Адаптив + анимации</li>
+                        <li><i class="fas fa-check"></i> Форма обратной связи</li>
+                        <li><i class="fas fa-check"></i> Бесплатные правки</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+                
+                <div class="price-card glass-card">
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Бизнес</span>
+                        <h3 class="price-card__title">Сайт-визитка</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">2 000</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> До 5 страниц</li>
+                        <li><i class="fas fa-check"></i> Уникальный дизайн</li>
+                        <li><i class="fas fa-check"></i> SEO-оптимизация</li>
+                        <li><i class="fas fa-check"></i> Установка на хостинг</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+                
+                <div class="price-card glass-card">
+                    <div class="price-card__header">
+                        <span class="price-card__tag">Премиум</span>
+                        <h3 class="price-card__title">Интернет-магазин</h3>
+                    </div>
+                    <div class="price-card__price">
+                        <span class="price-card__from">от</span>
+                        <span class="price-card__num">25 000</span>
+                        <span class="price-card__currency">₽</span>
+                    </div>
+                    <ul class="price-card__list">
+                        <li><i class="fas fa-check"></i> Каталог товаров</li>
+                        <li><i class="fas fa-check"></i> Корзина и оформление</li>
+                        <li><i class="fas fa-check"></i> Приём оплаты</li>
+                        <li><i class="fas fa-check"></i> Админ-панель</li>
+                    </ul>
+                    <a href="#calculator" class="price-card__btn">Рассчитать</a>
+                </div>
+            </div>
+            
+            <p class="prices__note">💡 Точную стоимость с учётом всех опций — рассчитай в <a href="#calculator">калькуляторе выше</a></p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">08</span>
+                <span class="section__label">Questions</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="faq__title">
+                Частые<br>
+                <span class="italic">вопросы</span>
+            </h2>
+            
+            <div class="faq__list">
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Сколько стоит сделать сайт?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Стоимость зависит от типа и сложности проекта: от <strong>1 000 ₽</strong> за правки на сайте до <strong>60 000 ₽</strong> за полноценный интернет-магазин с приёмом оплаты. Точную цену рассчитает <a href="#calculator">наш умный калькулятор выше</a>.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Сколько времени занимает разработка?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Простой лендинг — <strong>1-3 дня</strong>. Сайт-визитка — <strong>3-7 дней</strong>. Интернет-магазин — <strong>7-14 дней</strong>. Сроки могут меняться в зависимости от сложности и оперативности предоставления материалов.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Какие гарантии вы даёте?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Гарантирую: <strong>бесплатные правки до результата</strong>, <strong>30 дней бесплатной технической поддержки</strong> после сдачи, соблюдение сроков и качество кода. Работаем через безопасную сделку на Кворке — деньги перечисляются только после вашего одобрения.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Можно ли потом самому редактировать сайт?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>На <strong>Tilda и WordPress</strong> — легко, есть удобная админ-панель. На <strong>чистом коде</strong> — научу базовым правкам или сделаю их за вас. Также передаю все исходники для будущих доработок.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Работаете ли вы с моим хостингом?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, помогу настроить любой хостинг (Beget, REG.RU, TimeWeb и другие). Если хостинга нет — посоветую оптимальный для вашего проекта и помогу с регистрацией.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Что нужно для начала работы?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Для старта нужно: <strong>описание задачи</strong>, <strong>примеры сайтов</strong> которые нравятся (если есть), <strong>готовые тексты и фотографии</strong> (можем подобрать вместе при необходимости).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Делаете ли вы интернет-магазины?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, создаю интернет-магазины на <strong>WordPress (WooCommerce)</strong> или <strong>Tilda</strong>. С каталогом товаров, корзиной, оформлением заказа, приёмом онлайн-оплаты и админ-панелью для управления.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Какие способы оплаты?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Работаю через <strong>безопасную сделку на Кворке</strong> (рекомендую) или принимаю оплату на <strong>банковскую карту / СБП</strong>. Предоплата 30-50%, оставшаяся часть — после сдачи проекта.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card">
+                    <button class="faq-item__question">
+                        <span>Что входит в поддержку 30 дней?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>В бесплатную поддержку входит: <strong>исправление любых багов</strong>, <strong>мелкие правки</strong> текстов и картинок, <strong>консультации</strong> по работе сайта, <strong>помощь с настройкой</strong> хостинга и домена.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section__top">
+                <span class="section__number">09</span>
+                <span class="section__label">Get in touch</span>
+                <span class="section__line"></span>
+            </div>
+            
+            <h2 class="contact__title">
+                Есть проект?<br>
+                <span class="italic">Давайте обсудим</span> →
+            </h2>
+            
+            <div class="contact__layout">
+                
+                <!-- Контакты -->
+                <div class="contact__links">
+                    <a href="mailto:poluskinartem1@gmail.com" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">Email</span>
+                        <span class="contact-link__value">poluskinartem1@gmail.com</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <a href="https://t.me/grinch1111111" target="_blank" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">Telegram</span>
+                        <span class="contact-link__value">@grinch1111111</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <a href="tel:+79995627928" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">Phone</span>
+                        <span class="contact-link__value">+7 (999) 562-79-28</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <a href="https://t.me/studio_webly" target="_blank" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">TG-канал</span>
+                        <span class="contact-link__value">@studio_webly</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <a href="https://kwork.ru/user/artem_webly" target="_blank" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">Kwork</span>
+                        <span class="contact-link__value">kwork.ru/user/artem_webly</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <a href="https://t.me/webly_artem_bot" target="_blank" class="contact-link glass-row magnetic">
+                        <span class="contact-link__label">TG-бот</span>
+                        <span class="contact-link__value">@webly_artem_bot</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Форма -->
+                <form class="contact__form glass-card" id="contactForm" action="https://formsubmit.co/poluskinartem1@gmail.com" method="POST">
+                    
+                    <!-- Скрытые поля FormSubmit -->
+                    <input type="hidden" name="_subject" value="🚀 Новая заявка с Webly Studio!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://artem-del11.github.io/webly-studio/thanks.html">
+                    <input type="hidden" name="_autoresponse" value="Спасибо за заявку! Я свяжусь с вами в течение часа. — Артём, Webly Studio">
+                    
+                    <h3 class="contact__form-title">Оставь заявку 🚀</h3>
+                    <p class="contact__form-subtitle">Свяжусь с тобой в течение часа</p>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Как тебя зовут?</label>
+                        <input type="text" name="Имя" class="form-input" placeholder="Иван" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Телефон</label>
+                        <input type="tel" name="Телефон" class="form-input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Email <span class="form-optional">(необязательно)</span></label>
+                        <input type="email" name="Email" class="form-input" placeholder="your@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Расскажи о проекте</label>
+                        <textarea name="Описание_проекта" class="form-input form-textarea" placeholder="Например: нужен лендинг для салона красоты..." rows="4"></textarea>
+                    </div>
+                    
+                    <!-- Скрытое поле для данных калькулятора -->
+                    <input type="hidden" name="Расчёт_из_калькулятора" id="calcDataField" value="Калькулятор не использован">
+                    
+                    <button type="submit" class="form-submit magnetic">
+                        <span>Отправить заявку</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    
+                    
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="marquee">
+                    <div class="marquee__track">
+                        <span class="marquee__text marquee__text--1">WEBLY</span>
+                        <span class="marquee__text marquee__text--2">STUDIO</span>
+                        <span class="marquee__text marquee__text--1">WEBLY</span>
+                        <span class="marquee__text marquee__text--2">STUDIO</span>
+                        <span class="marquee__text marquee__text--1">WEBLY</span>
+                        <span class="marquee__text marquee__text--2">STUDIO</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__col">
+                    <span class="footer__label">© 2025-2026 Webly Studio</span>
+                </div>
+                <div class="footer__col">
+                    <span class="footer__label">Crafted with ♥ в Екатеринбурге</span>
+                </div>
+                <div class="footer__col">
+                    <a href="#" class="footer__link">Наверх ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
